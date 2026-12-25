@@ -1,0 +1,7 @@
+SpeechRecognition
+PyAudio
+requests
+openai
+gTTS
+pygame
+python-dotenv
